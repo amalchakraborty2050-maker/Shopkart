@@ -1,6 +1,6 @@
 # ShopKart - E-Commerce Website on Azure
 
-Live Demo: https://mango-bay-0a...azurestaticapps.net
+Live Demo: https://mango-bay-0d025ff10.3.azurestaticapps.net
 GitHub: https://github.com/amalchakraborty2050-maker/Shopkart
 
 ## About Project
