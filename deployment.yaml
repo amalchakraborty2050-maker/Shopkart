@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shopkart-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: shopkart
+  template:
+    metadata:
+      labels:
+        app: shopkart
+    spec:
+      containers:
+            - name: shopkart
+        image: nginx:alpine
+        ports:
+                - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: shopkart-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: shopkart
+  ports:
+    - port: 80
